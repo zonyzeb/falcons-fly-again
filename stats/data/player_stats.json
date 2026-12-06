@@ -152,23 +152,23 @@
     "slug": "ankit-pandey",
     "profile_photo": "https://media.cricheroes.in/user_profile/default_user_profile_m.png?v=39432630",
     "batting": {
-      "matches": 24,
-      "innings": 21,
+      "matches": 26,
+      "innings": 23,
       "not_outs": 1,
-      "runs": 301,
+      "runs": 302,
       "highest_score": 54,
       "highest_score_not_out": "",
-      "average": 15.05,
-      "strike_rate": 116.67,
+      "average": 13.73,
+      "strike_rate": 116.15,
       "thirties": 3,
       "fifties": 1,
       "hundreds": 0,
       "fours": 15,
       "sixes": 19,
-      "ducks": 0
+      "ducks": 1
     },
     "bowling": {
-      "matches": 24,
+      "matches": 26,
       "innings": 7,
       "overs": "12.0",
       "maidens": 0,
@@ -187,7 +187,7 @@
       "sixes_conceded": 2
     },
     "fielding": {
-      "matches": 24,
+      "matches": 26,
       "catches": 11,
       "caught_behind": 2,
       "run_outs": 0,
@@ -691,7 +691,7 @@
     "slug": "mahesh-angadi",
     "profile_photo": "https://media.cricheroes.in/user_profile/1663418392346_dAayM8KgeSZ9.jpg",
     "batting": {
-      "matches": 200,
+      "matches": 202,
       "innings": 95,
       "not_outs": 41,
       "runs": 420,
@@ -707,29 +707,29 @@
       "ducks": 13
     },
     "bowling": {
-      "matches": 200,
-      "innings": 190,
-      "overs": "453.0",
+      "matches": 202,
+      "innings": 191,
+      "overs": "454.0",
       "maidens": 19,
       "wickets": 236,
-      "runs_conceded": 3045,
+      "runs_conceded": 3050,
       "best_figures": "4/9",
       "three_wickets": 30,
       "five_wickets": 0,
       "economy": 6.72,
-      "strike_rate": 11.52,
-      "average": 12.9,
-      "wides": 239,
+      "strike_rate": 11.54,
+      "average": 12.92,
+      "wides": 241,
       "noballs": 64,
-      "dot_balls": 1493,
+      "dot_balls": 1496,
       "fours_conceded": 169,
       "sixes_conceded": 137
     },
     "fielding": {
-      "matches": 200,
+      "matches": 202,
       "catches": 60,
       "caught_behind": 0,
-      "run_outs": 27,
+      "run_outs": 28,
       "stumpings": 0,
       "assisted_run_outs": 6
     }
@@ -838,7 +838,7 @@
     "slug": "nithin-pandu",
     "profile_photo": "https://media.cricheroes.in/default/user_profile.png",
     "batting": {
-      "matches": 39,
+      "matches": 41,
       "innings": 18,
       "not_outs": 6,
       "runs": 67,
@@ -854,26 +854,26 @@
       "ducks": 2
     },
     "bowling": {
-      "matches": 39,
-      "innings": 35,
-      "overs": "59.5",
+      "matches": 41,
+      "innings": 36,
+      "overs": "60.3",
       "maidens": 1,
       "wickets": 35,
-      "runs_conceded": 447,
+      "runs_conceded": 448,
       "best_figures": "3/1",
       "three_wickets": 3,
       "five_wickets": 0,
-      "economy": 7.47,
-      "strike_rate": 10.26,
-      "average": 12.77,
+      "economy": 7.4,
+      "strike_rate": 10.37,
+      "average": 12.8,
       "wides": 19,
       "noballs": 5,
-      "dot_balls": 179,
+      "dot_balls": 182,
       "fours_conceded": 16,
       "sixes_conceded": 32
     },
     "fielding": {
-      "matches": 39,
+      "matches": 41,
       "catches": 12,
       "caught_behind": 0,
       "run_outs": 4,
@@ -887,7 +887,7 @@
     "slug": "prem",
     "profile_photo": "https://media.cricheroes.in/user_profile/1753261081746_8XsNHD6CENW1.jpeg",
     "batting": {
-      "matches": 113,
+      "matches": 115,
       "innings": 97,
       "not_outs": 13,
       "runs": 1377,
@@ -903,7 +903,7 @@
       "ducks": 10
     },
     "bowling": {
-      "matches": 113,
+      "matches": 115,
       "innings": 99,
       "overs": "234.1",
       "maidens": 7,
@@ -922,10 +922,10 @@
       "sixes_conceded": 97
     },
     "fielding": {
-      "matches": 113,
+      "matches": 115,
       "catches": 31,
       "caught_behind": 5,
-      "run_outs": 7,
+      "run_outs": 8,
       "stumpings": 1,
       "assisted_run_outs": 9
     }
